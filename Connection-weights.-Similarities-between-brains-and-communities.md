@@ -1,0 +1,5 @@
+One of the possibilities of this project is that we will discover that communities 'think' in a way that is similar to the way that brains think. The [Architecture](https://inkytech.atlassian.net/wiki/spaces/IT/overview) section of the [Project Readme page](https://github.com/Inky-Tech-Pty-Ltd/Links) gets very close to this possibility.
+
+The core idea is that the architecture of both brains and communities have processing units and connections. In both cases, thinking and learning is substantially a process of changing connection weights, including the formation of new connections, and the severing of connections which have passed their use-buy date.
+
+In terms of the programming task, this suggests that connections and connection weights should be quite central to the types of reputational claims that our agents make. We can imagine each agent maintaining a list of connections and (private) connection weights ... and also a set of rules about which other agents that information will be published to, and indeed whether the agent wants to make public representations of connection strength that are different from their private representation.
