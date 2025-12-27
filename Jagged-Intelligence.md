@@ -10,3 +10,4 @@ An AI that had a digital equivalent of shame in its reward function would not be
 
 https://github.com/user-attachments/assets/aae70719-37f0-48fa-a995-1a503cff8d3a
 
+... also, however I varied the specification brief, I could not get the AI to make the voiceover go quiet while the clock ticked out the few seconds for the verification codes to make it through the social graph from Alice to girl-Bob. Ugh, AI! So close, but ultimately a fail. 
