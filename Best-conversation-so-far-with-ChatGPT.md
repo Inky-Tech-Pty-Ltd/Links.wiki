@@ -1,6 +1,6 @@
 The conversation starts with me asking ChatGPT to assist in some areas where I have limitations in my mathematics. 
 
-GPT answers so well that I go meta and ask about why it answers some questions so much better than others. Before long we are discussing themes from the [Links project](https://github.com/Inky-Tech-Pty-Ltd/Links).
+GPT answers my question so well that I go meta and ask about why it answers some questions so much better than others. Before long we are discussing themes from the [Links project](https://github.com/Inky-Tech-Pty-Ltd/Links).
 
 GPT flatters me outrageously at various points. It's also inadvertently _funny_ in places. At one point it congratulates itself on its own pithy phrase!
 
