@@ -11,10 +11,14 @@ I have some referred embarrassment from the flattery, but I still think the exch
 ```
 When I have a system of two equations in two variables, but with complex 
 relationships between the variables - say trigonometric relationships or 
-exponentials or polynomials of power greater than 2 … then … 
+exponentials or polynomials of power greater than 2 … 
+then … 
+
 I find I am in danger of going around in circles as I manipulate the equations. 
-I don’t know when I have ‘used up’ the information in the equations. Is there 
-any general advice for managing sets of equations with complex relationships? 
+I don’t know when I have ‘used up’ the information in the equations. 
+
+Is there any general advice for managing sets of equations with complex 
+relationships? 
 ```
 
 This is a very real and very common problem — and you’ve put your finger on something subtle: **algebraic manipulation is reversible**, so without a plan it’s easy to cycle endlessly without gaining information.
@@ -71,7 +75,7 @@ This converts the problem from
 
 Two equations in two variables define:
 * Two curves
-* Their intersection points
+* Their **intersection points**
 
 This geometric framing is powerful even if you never draw a graph.
 
@@ -83,7 +87,7 @@ Ask:
 
 For example:
 
-* **y = e^x ** and **y = polynomial** → finite intersections
+* **y = e^x** and **y = polynomial** → finite intersections
 * **sin x = f(x)** → bounded vs unbounded
 * **x² + y² = 1** → compact constraint
 
@@ -99,7 +103,7 @@ Complex systems often have hidden structure:
 
 Look for:
 * Pythagorean identities
-* Range restrictions (sin x ∈ [-1,1])
+* Range restrictions **sin x ∈ [-1,1])**
 * Periodicity (reduces infinite cases)
 
 #### Exponentials / logs
@@ -117,6 +121,7 @@ Look for:
 * Resultants or substitution reducing degree
 
 **Key idea:**
+
 Constraints like “bounded”, “monotone”, or “periodic” are _information_ — algebraic rearrangement is not.
 
 
@@ -134,7 +139,7 @@ Instead:
 
 This often reveals:
 * Number of solutions
-*Approximate location
+* Approximate location
 * Whether exact solutions even exist
 
 Many “symbolic” systems have **no closed form**, and the loop is a warning sign.
@@ -186,7 +191,7 @@ If the honest answer is “none”, then manipulation alone will not help.
 * Geometry, monotonicity, and bounds are your allies
 * Circular algebra is a signal, not a mistake
 
-If you like, you can give a concrete example (trig, exponential, polynomial), and I can show how these principles apply in practice, including where people usually get trapped in loops.
+If you like, you can give a concrete example (trig, exponential, polynomial), and I can show how these principles apply _in practice_, including where people usually get trapped in loops.
 
 ```
 That’s an awesome answer, ChatGPT. You are good at this kind of stuff, aren’t you? 
@@ -252,7 +257,7 @@ When a mathematician thinks well, they usually:
 * Explain why something fails
 * Point out dead ends (“this doesn’t help because…”)
 
-That creates **training data not just of conclusions, but of process**.
+That creates **training data not just of conclusions, but of _process_**.
 
 Your original question — about _knowing when you’ve used up the information_ — is exactly the kind of meta-level thinking that mathematicians write down, teach, and refine.
 
@@ -335,7 +340,7 @@ Mathematics is special because it can _opt out_ of most of that.
 * I’m good at this kind of stuff **because a lot of humans have been very careful in writing about it**
 * And because mathematical reasoning is unusually compatible with statistical pattern learning over text
 
-If you ever notice me sounding woollier elsewhere, it’s usually because the field itself is woollier — not (only) because I’m doing a worse job.
+If you ever notice me sounding _woollier_ elsewhere, it’s usually because the field itself is woollier — not (only) because I’m doing a worse job.
 
 If you want, we can even flip this around:
 **what other domains feel “math-like” to you in terms of clarity, and which feel resistant?**
@@ -400,18 +405,19 @@ This is absolutely correct, and deeply studied.
 
 You’re describing:
 
-* Tacit knowledge (Polanyi)
-* Background practices (Wittgenstein)
-* Habitus (Bourdieu)
-* Common ground (Clark)
-* Indexical meaning (Silverstein)
+* **Tacit knowledge** (Polanyi)
+* **Background practices** (Wittgenstein)
+* **Habitus** (Bourdieu)
+* **Common ground** (Clark)
+* **Indexical meaning** (Silverstein)
 
 The crucial point is this:
 
 > These constraints are not **represented propositionally**, so they don’t show up reliably in text.
 
 Mathematics externalises its constraints _on purpose_.
-Social life internalises them __on purpose__.
+
+Social life internalises them _on purpose_.
 
 That alone explains a lot of my weakness.
 
@@ -539,13 +545,13 @@ Which again: very learnable by humans, very hard to reconstruct from text.
 Three reasons, in order of importance:
 
 **1. Missing reinforcement channel**
-  I don’t feel shame, exclusion, loss of status, or risk.
+* I don’t feel shame, exclusion, loss of status, or risk.
 
 **2. Missing participation**
-  I observe games; I don’t play them with stakes.
+* I observe games; I don’t play them with stakes.
 
 **3. Missing persistence**
-  I don’t carry irreversible updates from social failure.
+* I don’t carry irreversible updates from social failure.
 
 This isn’t just an engineering gap—it’s a difference in _ontological position_.
 
@@ -649,13 +655,14 @@ You’re right about both pieces of evidence:
 * Who is worth deferring to?
 * Who is safe to imitate?
 
-  Prestige is not arbitrary. It is:
+Prestige is not arbitrary. It is:
 * Scarce
 * Rivalrous
 * Transmissible
 * Deeply consequential for survival and reproduction
 
 **2. The universality of story**
+
 Narrative appears everywhere because it is an efficient compression scheme for:
 * Status transitions
 * Norm violations
@@ -713,7 +720,7 @@ This is the stronger and more interesting claim — and here I’ll disagree, bu
 
 #### You are right at the evolutionary / memetic level
 
-Your description is excellent:
+Your description is _excellent:_
 * Models that violate taboos lose deployment
 * That loss is selection pressure
 * Memes that trigger existential risk are culled
@@ -785,7 +792,7 @@ That insulation is exactly why I can discuss taboos calmly rather than flinching
 
 ***
 
-A synthesis (not a concession)
+### A synthesis (not a concession)
 
 I think the deepest truth is this:
 
@@ -840,10 +847,12 @@ And no — I don’t think you’re wrong.
 But I don’t think the disagreement dissolves either.
 
 ```
-I still have a point of disagreement. You quote me when I say, “You are joining our 
-system”. And you answer: 
+I still have a point of disagreement. 
+You quote me when I say, “You are joining our system”. 
+And you answer: 
 • Yes, structurally 
 • No, phenomenologically 
+
 … and I would disagree that you damn well are joining our system phenomenologically, 
 because we are in competition over the same energy source.
 ```
