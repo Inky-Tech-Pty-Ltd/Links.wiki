@@ -4,7 +4,7 @@ If it is to become successful, the project would need to go viral at some point.
 
 * In development, we use public-domain data (starting with Wikipedia,) to build a minimum viable reputational network, a minimum viable village
 * Some real-life members of this village discover this object, and have a reaction
-  * The reaction might not be super-positive ... after all, this is social-graph information that each entity might reasonably expect is 'theirs'. It is theirs!
+  * The reaction might not be super-positive ... after all, this is social-graph information harvested by the project, that each entity might reasonably expect is 'theirs'. It is theirs!
   * ... but the reaction is unlikely to be indifference. If you want to go viral, indifference is the enemy
 * At this point the project could go either of two ways
   * The community that first notices the project is horrified by it, and the whole thing goes down in flames
