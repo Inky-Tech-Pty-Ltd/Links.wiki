@@ -22,4 +22,5 @@ The project must:
 Wikipedia Admins, because:
 * Huge experience with mediating competition for prestige
 * A [formally defined norm for assuming good faith](https://en.wikipedia.org/wiki/Wikipedia:Assume_good_faith)
-* Knowledge of, and significant pride in, the construction of a public-good asset. Deep understanding that this asset was built by a collaborative effort fuelled by a reputation economy.
+* Knowledge of, and significant pride in, the construction of a public-good asset
+* Deep understanding that this asset was built by a collaborative effort fuelled by a reputation economy.
