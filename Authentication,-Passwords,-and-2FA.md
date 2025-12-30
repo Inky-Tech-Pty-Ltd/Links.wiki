@@ -1,14 +1,20 @@
-The web is a village. A key feature of the web is the hyperlink.
- 
-This was developed by Tim Berners-Lee as a handy way to jump from Web Page A to related information in Web Page B.
-A few years later Larry Page and Sergey Brin realised that the hyperlink was also a reputation claim by page A about page B. 
-By this stage there were very many of such claims allowing Page and Brin to calculate the prestige of page B within its village.
-
-Imagine that web page B is Bob's bank. 
 When Bob uses a search engine to find his bank, the next step is an authentication ceremony that is asymmetrical. 
-The bank asks Bob to authenticate, but Bob does not ask for the same the bank. 
-This is because Bob found the bank using search in the social graph of the bank's village. 
+The bank asks Bob to authenticate, but Bob does not ask for the same from the bank. This is in spite of the high-stakes informational exchange that might come next!
+ 
+Bob's strategy 'works' because of the way he found the bank.
 
-This project envisages a symmetrical authentication ceremony where Bob finds the real bank in its 'web' village *and then* the bank finds the real Bob in his 'social' village.
+The bank's online functionality exists inside a node-and-edge graph - the graph of the web. Since 1997, when Larry Page developed PageRank, we have been using search engines that leverage the network of prestige that is built into that graph. When we use search, we don't stumble onto the fake bank.
 
-It would be a very fancy outcome for this project if we come to a place where Bob does not need a password or 2FA.
+Bob is also part of a node-and-edge edge graph - a social graph. The linkages in this graph that would attest to Bob's identity are scattered across many domains, many channels, and many stores of information. 
+
+If this project becomes an important part of the world, a very cool outcome would be a much more symmetrical authentication ceremony. In this ceremony, first Bob would find the real bank in its 'web' village *and then* the bank would find the real Bob in his 'social' village. 
+
+How good would it be if we could do away with passwords and 2FA?
+
+### Symmetric Authentication
+
+
+https://github.com/user-attachments/assets/25f29864-9212-4b0a-a4eb-a74d247bf671
+
+
+
