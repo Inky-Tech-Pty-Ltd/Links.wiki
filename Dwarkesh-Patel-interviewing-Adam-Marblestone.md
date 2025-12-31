@@ -13,9 +13,13 @@
 
 ### Observation:
 At this point, Marblestone is making me think: 
+
 Up to now I've had in my mind a model of (1) processors, (2) connections, and (3) connection weights. 
+
 But now I'm going for (1) processors, (2) connections, (3) weights, **AND (4) how *frozen* the weights are** ... 
+
 ... in this scheme, ancient, basically hardwired connections would be *way frozen* whereas the learning circuitry is much more plastic. 
+
 I know I'm always in danger of over-thinking by analogy, but the analogy that hits me as you go through these levels is that it feels like taking successive derivatives. In the sense that each time you throw away a bunch of specifics in order to reveal a deeper pattern.
 Which would beg the question ... what are the *next* derivatives after *degrees-of-frozenness*?
 
