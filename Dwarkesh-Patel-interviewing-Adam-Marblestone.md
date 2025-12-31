@@ -1,5 +1,7 @@
 ### Interview
 
+Adam Marblestone - CEO of [Convergent Research](https://www.convergentresearch.org/). Also on the board of [Lean Programming Language](https://lean-lang.org/) ... (for formal proofs)
+
 OMG they are *so* close to the stuff in this project. Good news/bad news: Good - at least we are thinking in the right space. Bad: They have so much resource. Q. How to compete? A. By attracting a community.
 
 Marblestone's utterances are amazingly precise. With most speakers you have to untangle speech to get decent statements on paper, but with Marblestone you get intelligence directly from mouth to page. Ugh! Dude is smart.
@@ -42,6 +44,6 @@ Also all that frozen stuff seems to be the first filters - fast, non-negotiable 
 * 1:23:30 ... perhaps not directly relevant to the project, (but holy crap!) ... a conversation about 'automating math'. The Lean programming language can verify proofs. Marbles stone believes it is not too far away to have functionality that looks through the network of proofs to search for 'good' theorems ... being those theorems that compress the existing bod of proofs ... for example if there are 50 proofs that are all long and cumbersome, but then the AI finds and proves a simple little theorem that compresses those 50 proofs into much smaller statements (or perhaps demonstrates that 40 of them are just special cases of the remaining 10) ... than that would be a good proof. And the mathematicians are redundant, far out!! ... get a trade as a sparky or a plumber, dude, at least you'll be quick to calculate how much cable or pipe you can save by cutting the corner :p 
   * Ie use something recognisably similar to AlphaGo, but instead of playing Go for reward, the thing is playing the mathematics game with the Riemann hypothesis as a reward
   * 1:28:50 ... also to apply such a 'formal proof' approach to demonstrate that a given piece of software is not hackable by these sets of attack vectors. I saw examples of this at IETF Montreal
-* From 1:38:00 or so there are a bunch of 'too hard' questions - consciousness etc. Kinda fun, but perhaps not as useful in the end.
+* From 1:44:55 The [Gap Map](https://www.gap-map.org/) - a list of 'gaps' identified by researchers. Things that, if solved or built or invested in ... could lift a whole discipline together.
 
 
