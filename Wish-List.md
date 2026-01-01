@@ -1,6 +1,7 @@
 ### Errm ... this is a dumb way of doing this ...
 
-Set up a 'GitHub Project'. Review the stuff below and make tickets out of whatever is useful. Also review the [Trello board](https://trello.com/b/WDWAeGNh/links) for the same.
+* Set up a 'GitHub Project'. Review the stuff below and make tickets out of whatever is useful 
+* Also review the [Trello board](https://trello.com/b/WDWAeGNh/links) for the same.
 
 ---
 
