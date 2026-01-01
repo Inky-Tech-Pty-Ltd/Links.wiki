@@ -1,3 +1,9 @@
+### Errm ... this is a dumb way of doing this ...
+
+Set up a 'GitHub Project'. Review the stuff below and make tickets out of whatever is useful. Also review the [Trello board](https://trello.com/b/WDWAeGNh/links) for the same.
+
+---
+
 1. The very first code task is to find some kind of public reputation network, ascertain that we are allowed to harvest data from it, and then have a go at harvesting that data. For now I am liking, 'the village of all English Wikipedia Admins' - partly because of the norm in that village of assuming good faith. The process of harvesting reputation data is uncomfortably close to identity theft. This could work for us or violently against us. If we (kinda) steal someone's identity, you can at least imagine that the person would be interested, maybe horrified. If we can quickly turn that interest into engagement with the project, we have won. 
 
 >> For a Wikipedia admin, there is deep knowledge and significant pride in the reputation system that they maintain. If we are able to suggest to them a generalization of that system into a broader set of governance questions than just managing the encyclopaedia, they might be very into it. 
