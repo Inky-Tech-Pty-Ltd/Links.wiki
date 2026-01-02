@@ -6,7 +6,8 @@ He has a home page [here](https://sjbyrnes.com/). There's a running blog/series 
 
 [Brain-Like AGI Safety.pdf](https://github.com/user-attachments/files/24403507/brain-like-AGI-safety.pdf)
 
-... 200 pages ... but well-organised and pretty easy to find what is relevant.
+... 200 pages ... but well-organised and pretty easy to find what is relevant. Be forewarned: this a rather informal document. Lots of colloquial language. Lots of exclamation marks.
+
 
 ### Are social constraints necessary for AGI?
 
