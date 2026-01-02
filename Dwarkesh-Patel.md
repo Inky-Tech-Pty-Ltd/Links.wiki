@@ -9,7 +9,7 @@ There's more work to be done below. Ideally, fix all the links and add some comm
 *** Interviews
 Or rather, the ones that seem most important to @joerasmussen (in reverse chronological?) ...
 
-* Adam Marblestone: [Interview](https://youtu.be/_9V_Hbe-N1A) ... [commentary in this wiki](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Adam-Marblestone-interviewed-by-Dwarkesh-Patel)
+* Adam Marblestone: [Interview](https://youtu.be/_9V_Hbe-N1A) ... the commentary ran on a bit and ended up in a [separate wiki page](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Adam-Marblestone-interviewed-by-Dwarkesh-Patel)
 * Ilya Sutskever
 * Satya Nadella
 * Andrej Karpathy
