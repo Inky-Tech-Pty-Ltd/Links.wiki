@@ -1,6 +1,8 @@
-Dwarkesh Patel is a YouTuber and blogger with wide-ranging interests, but with specific focus on (1) strategic competition between great powers and (2) Artificial Intelligence. The material in (2) is super-relevant to the Links project. Patel's interviews are high-quality, and he's leveraging that quality to gain access to the giants of the field. This is true to the point where current interviewees are fairly heavily referencing previous interviews ... suggesting that the interview sequence is becoming an important resource for the gods of the field to keep track of each other.
+Dwarkesh Patel is a YouTuber and blogger with many wide-ranging interests. Amongst those areas of interest, two stand out (1) strategic competition between great powers and (2) Artificial Intelligence. 
 
-> An example: Patel asks nearly all of interviewees, "How long until AGI." In a recent interview Adam Marblestone said, “I don’t really know Dwarkesh, but I use your podcasts to gauge the distribution of estimates amongst the experts in the field.
+The material in (2) is super-relevant to the Links project. Patel's interviewees are starting to cross reference each other’s responses. Dwarkesh is cornering the market!
+
+> An example: Patel asks nearly all of interviewees, "How long until AGI?" In a recent interview Adam Marblestone said, “I don’t really know Dwarkesh, but I use your podcasts to gauge the distribution of estimates amongst the experts in the field.”
 
 There's more work to be done below. Ideally, fix all the links and add some commentary
 
