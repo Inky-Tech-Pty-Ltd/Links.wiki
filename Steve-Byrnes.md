@@ -6,7 +6,7 @@ He has a home page [here](https://sjbyrnes.com/). There's a running blog/series 
 
 [Brain-Like AGI Safety.pdf](https://github.com/user-attachments/files/24403507/brain-like-AGI-safety.pdf)
 
-... 200 pages ... but well-organised and pretty easy to find what is relevant. Be forewarned: this a rather informal document. Lots of colloquial language. Lots of exclamation marks.
+... 200 pages ... but well-organised and pretty easy to find what is relevant. It’s not written in formal style. Lots of exclamation marks!
 
 
 ### Are social constraints necessary for AGI?
@@ -19,13 +19,15 @@ From about p.50, in section 3 of Byrnes' pdf above, he makes an argument that is
 
 @joerasmussen would defend the position of the project as follows:
 
-> As Robert Axelrod's games between competing agents became more realistic, an emergent property was that populations without wolves were inherently unstable. In a population that was all sheep and no wolves, a single mutation towards wolfishness might have a runaway success, and a destabilising effect.
+> Robert Axelrod's later, multi-agente, evolutionary games demonstrated an emergent property where populations without any ‘wolves’ were inherently unstable. In a population that was all sheep and no wolves, a single mutation towards wolfishness might have a runaway success, and a destabilising effect on any previously established equilibrium.
 
 > The application to Byrnes' argument would go like this: If we have a world with _zero_ psychopath AIs, then we have zero incentive to defend ourselves against psychopath AIs. The somewhat uncomfortable lemma is that we achieve a more stable outcome if the world includes some psychopath AIs (and a well-tuned immune system against them).    
 
-—-
+——
 
-Ok, I have now had a go at all of Byrnes’ pre-release paper, and I have many points of difference. Near the conclusion he says, there are two paths to AGI alignment. I disagree, and I disagree with many of the premises. Byrnes’ two paths:
+Ok, I now feel that I am across the major points of Byrnes’ paper. Many things were useful in tuning-up the ideas of this project, but I have many points of difference. 
+
+Near the conclusion he says, there are two paths to AGI alignment. I disagree, and I disagree with many of the premises. Byrnes’ two paths:
 
 1. The “Controlled AGI” path, we try, more or less directly, to manipulate what the AGI is
 trying to do.
@@ -55,3 +57,5 @@ This is the best trick on the planet so far. If AIs are to compete with us, they
 The comforting thing about that is that the trick, *by definition,* is about alignment with norms … so that in the phase where AIs are getting on top of that trick, they are learning about noticing rules, obeying rules, pushing and breaking rules, getting caught, getting away with it … and joining coalitions to change the rules. All of which is recognisably human stuff, aligned with the ways we think the world should work.
 
 To the extent that I am pessimistic about alignment, it is because ’social organisation’ and ‘cultural learning’ are most unlikely to be the last ever technologies invented by evolution. When evolution invents new technologies, there’s a nasty history of whole previous epochs being swept away to be replaced by something new.
+
+Byrnes’ whole document is made weaker by the hyperbole. There is so much in there that is good - ugh! bro needs an editor.
