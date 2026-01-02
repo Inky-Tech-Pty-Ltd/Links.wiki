@@ -8,4 +8,4 @@ Ugh! Work to be done.
 Plus all the people the project needs to track, but has not:
 * Yann LeCun
 * Demis Hassabis
-* Steve Byrnes
+* [Steve Byrnes](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Steve-Byrnes)
