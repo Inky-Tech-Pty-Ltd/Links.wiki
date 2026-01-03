@@ -17,7 +17,7 @@ Or rather, the ones that seem most important to @joerasmussen (in reverse chrono
 * [Richard Sutton](https://youtu.be/21EYKqUsPfg?si=QovARM3RaNsgL4Bo)
 * [George Church](https://youtu.be/olmHHxFQwxo?si=Alw3NopfPZJP_oJz)
 * [Joseph Henrich](https://youtu.be/TcfhrThp1OU?si=os2pWVSidnm0p37s)
-* Satya Nadella (again) [inyerview](https://youtu.be/4GLSzuYXh6w?si=jPbOQXNUPTxSiGrc)
+* Satya Nadella (again) [interview](https://youtu.be/4GLSzuYXh6w?si=jPbOQXNUPTxSiGrc)
 * [Adam Brown](https://youtu.be/XhB3qH_TFds?si=qLG7IgiwGW_tQPxW)
 * [David Reich](https://youtu.be/Uj6skZIxPuI?si=ERnGFYZik7JyGRyZ)
 * [Dario Amodei](https://www.youtube.com/watch?v=Nlkk3glap_U)
