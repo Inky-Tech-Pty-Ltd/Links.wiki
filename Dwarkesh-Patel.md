@@ -10,13 +10,13 @@ There's more work to be done below. Ideally, fix all the links and add some comm
 Or rather, the ones that seem most important to @joerasmussen (in reverse chronological?) ...
 
 * Adam Marblestone: [Interview](https://youtu.be/_9V_Hbe-N1A) ... the commentary ran on a bit and ended up in a [separate wiki page](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Adam-Marblestone-interviewed-by-Dwarkesh-Patel)
-* Ilya Sutskever
-* Satya Nadella
-* Andrej Karpathy
-* Nick Lane
-* Richard Sutton
-* George Church
-* Joseph Henrich
+* [Ilya Sutskever](https://youtu.be/aR20FWCCjAs?si=oDe0G4I4zEgJhlco)
+* [Satya Nadella](https://youtu.be/8-boBsWcr5A?si=eGzjyPEMuxw1vu7I)
+* [Andrej Karpathy](https://youtu.be/lXUZvyajciY?si=CmKFJ-p14CjyGvlu)
+* [Nick Lane](https://youtu.be/0GMWxuYuxJI?si=6NW8oKx4SU15KWHU)
+* [Richard Sutton](https://youtu.be/21EYKqUsPfg?si=QovARM3RaNsgL4Bo)
+* [George Church](https://youtu.be/olmHHxFQwxo?si=Alw3NopfPZJP_oJz)
+* [Joseph Henrich](https://youtu.be/TcfhrThp1OU?si=os2pWVSidnm0p37s)
 * Satya Nadella (again)
 * Adam Brown
 * David Reich
