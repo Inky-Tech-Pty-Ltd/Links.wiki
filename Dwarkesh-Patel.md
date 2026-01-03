@@ -21,7 +21,7 @@ Or rather, the ones that seem most important to @joerasmussen (in reverse chrono
 * [Adam Brown](https://youtu.be/XhB3qH_TFds?si=qLG7IgiwGW_tQPxW)
 * [David Reich](https://youtu.be/Uj6skZIxPuI?si=ERnGFYZik7JyGRyZ)
 * [Dario Amodei](https://www.youtube.com/watch?v=Nlkk3glap_U)
-* Demis Hassabis - CEO of DeepMind (Google) - Gemini, AlphaGo/AlphaZero/Alpha Fold [interviwew](https://youtu.be/qTogNUV3CAI?si=l6hrcn9NqfcFB_IO)
+* Demis Hassabis - CEO of DeepMind (Google) - Gemini, AlphaGo/AlphaZero/Alpha Fold [interviwew](https://youtu.be/qTogNUV3CAI?si=l6hrcn9NqfcFB_IO) … [commentary](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Demis-Habassis-interviewed-by-Dwarkesh-Patel)
  
 
 Note this is definitely a curated list, rather than comprehensive. Interesting to me as I put it together that a lot of AI geeks are not making the cut for this selection … but the natural scientists that Patel has interviewed have basically all made the cut.
