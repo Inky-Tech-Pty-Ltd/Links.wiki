@@ -22,6 +22,7 @@ Or rather, the ones that seem most important to @joerasmussen (in reverse chrono
 * [David Reich](https://youtu.be/Uj6skZIxPuI?si=ERnGFYZik7JyGRyZ)
 * [Dario Amodei](https://www.youtube.com/watch?v=Nlkk3glap_U)
 * Demis Hassabis - CEO of DeepMind (Google) - Gemini, AlphaGo/AlphaZero/Alpha Fold [interviwew](https://youtu.be/qTogNUV3CAI?si=l6hrcn9NqfcFB_IO)
+  * 25:45 Safety, alignment. Hassabis talks about some dangers, including an AGI that can do deception. I am far from the herd in this interview series on this question. I would say it can’t be an AGI *unless* it can do deception. Deception, and a dozen similar foibles are such a key part of human intelligence. Humans do deception, and they have dark motives … but they are constrained by their societies. We need to drop AIs into that same framework. If alignment is a legislative program, we are screwed. It needs to be that the economic and evolutionary forces create the constraints that drive alignment - the same as we have for humans.
 
 Note this is definitely a curated list, rather than comprehensive. Interesting to me as I put it together that a lot of AI geeks are not making the cut for this selection … but the natural scientists that Patel has interviewed have basically all made the cut.
 
