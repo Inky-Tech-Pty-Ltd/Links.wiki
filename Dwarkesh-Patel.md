@@ -17,11 +17,11 @@ Or rather, the ones that seem most important to @joerasmussen (in reverse chrono
 * [Richard Sutton](https://youtu.be/21EYKqUsPfg?si=QovARM3RaNsgL4Bo)
 * [George Church](https://youtu.be/olmHHxFQwxo?si=Alw3NopfPZJP_oJz)
 * [Joseph Henrich](https://youtu.be/TcfhrThp1OU?si=os2pWVSidnm0p37s)
-* Satya Nadella (again)
-* Adam Brown
-* David Reich
-* [Dario Amodei interview](https://www.youtube.com/watch?v=Nlkk3glap_U)
-* Demis Hassabis
+* [Satya Nadella (again)](https://youtu.be/4GLSzuYXh6w?si=jPbOQXNUPTxSiGrc)
+* [Adam Brown](https://youtu.be/XhB3qH_TFds?si=qLG7IgiwGW_tQPxW)
+* [David Reich](https://youtu.be/Uj6skZIxPuI?si=ERnGFYZik7JyGRyZ)
+* [Dario Amodei](https://www.youtube.com/watch?v=Nlkk3glap_U)
+* [Demis Hassabis](https://youtu.be/qTogNUV3CAI?si=l6hrcn9NqfcFB_IO)
 
 Note this is definitely a curated list, rather than comprehensive. Interesting to me as I put it together that a lot of AI geeks are not making the cut for this selection … but the natural scientists that Patel has interviewed have basically all made the cut.
 
