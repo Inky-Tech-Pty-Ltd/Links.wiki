@@ -4,7 +4,7 @@ The material in (2) is super-relevant to the Links project. Patel's interviewees
 
 > An example: Patel asks nearly all of interviewees, "How long until AGI?" In a recent interview Adam Marblestone said, “I don’t really know Dwarkesh, but I use your podcasts to gauge the distribution of estimates amongst the experts in the field.”
 
-There's more work to be done below. Ideally, fix all the links and add some commentary
+@joerasmussen plans to add commentary for each of these - not so much because anyone might read it as because it helps to crystallise knowledge.
 
 *** Interviews
 Or rather, the ones that seem most important to @joerasmussen (in reverse chronological?) ...
