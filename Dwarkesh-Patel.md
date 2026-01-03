@@ -7,7 +7,7 @@ The material in (2) is super-relevant to the Links project. Patel's interviewees
 @joerasmussen plans to add commentary for each of these - not so much because anyone might read it as because it helps to crystallise knowledge.
 
 *** Interviews
-Or rather, the ones that seem most important to @joerasmussen (in reverse chronological?) ...
+Or rather, the ones that seem most important to @joerasmussen (in reverse chronological) ...
 
 * Adam Marblestone: [Interview](https://youtu.be/_9V_Hbe-N1A) ... [commentary on a separate wiki page](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Adam-Marblestone-interviewed-by-Dwarkesh-Patel)
 * [Ilya Sutskever](https://youtu.be/aR20FWCCjAs?si=oDe0G4I4zEgJhlco)
