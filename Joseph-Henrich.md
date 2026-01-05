@@ -2,13 +2,11 @@
 
 # The Secret of our Success
 
-Much of this material, I know from other sources, but holy crap ...
+Much of this material, I know from other sources, so I found myself skimming. No notes at all until p.135.
 
-... to date, @joerasmussen, has been saying or thinking something like: "Sapiens; and our closest relatives the chimpanzees and gorillas, have pulled off the trick of grouping in villages for non-zero gains from trade. A few other species - some birds, elephants, and some aquatic mammals seem to have found the same strategy by parallel evolution ... BUT only sapiens has then turned *cultural knowledge* to the task of surviving in many different environments. All the other social species are stuck in a single, specific ecological niche." This has been Joe's position, now contradicted by Henrich ...
+### Notes by page (perhaps more interesting is the more synthesized commentary further below)
 
-### Notes by page (perhaps more interesting is the commentary further below)
-
-* pp. 135-137 Evidence of killer whales using cultural knowledge to exploit different environments (part of the evidence is menopause - of course, duh!) ... and then Elephants p136 ... Joe had not previously thought about the huge range of environments traversed by Elephants ... WAY in contrast to chimps and gorillas ... and then Henrich does not mention birds but the extension of the idea seems obvious ... those damn smart crows and ravens traverse one or two environments ... and would have a big payoff for being able to communicate whatever trick they learned. Would be great here to insert a link to the ABC Conversations episode with the raven guy. Can I find that? Poor raven guy can't trap the buggers, because as soon as one raven works out how to escape, it tells all the others!! Traps only work first-go. After that the trick is known in the community. Gotta find that reference ... here it is [Sarah Kanowski interviews Darryl Jones on ABC Conversations](https://www.abc.net.au/listen/programs/conversations/conversations-darryl-jones-suburban-birds/14032994)
+* pp. 135-137 Evidence of killer whales using cultural knowledge to exploit different environments (part of the evidence is menopause - of course, duh!) ... and then Elephants p136 ... Joe had not previously thought about the huge range of environments traversed by Elephants ... WAY in contrast to chimps and gorillas ... and then Henrich does not mention birds but the extension of the idea seems obvious ... those damn smart crows and ravens traverse many environments ... and would have a big payoff for being able to communicate whatever trick they learned. Would be great here to insert a link to the ABC Conversations episode with the raven guy. Can I find that? Poor raven guy can't trap the buggers, because as soon as one raven works out that its a trap, it tells all the others!! Traps only work first-go. Gotta find that reference ... here it is [Sarah Kanowski interviews Darryl Jones on ABC Conversations](https://www.abc.net.au/listen/programs/conversations/conversations-darryl-jones-suburban-birds/14032994)
 
    * In this view, the parallel development of culture in Sapiens, Elephants, Ravens, and Killer Whales would put all those species a rung above the chimps and gorillas, who are stuck in their single environment. Poor old elephants have the fancy culture trick, but are stuck by being so damn BIG ... and in competition with bloody sapiens for resources. How did we beat them? I wonder, did we get there quicker by fluke and then actively suppress any development they made toward technology? Imagine facing an elephant wielding a projectile weapon, OMG. They are a bit strong. Elephant wars ... not funny or trivial in some parts of the world.
   * Not to mention a killer whale that decides it doesn't like boats.
@@ -30,6 +28,8 @@ Much of this material, I know from other sources, but holy crap ...
 * p.281 How old is cumulative culture? Eg 4mil there are cut marks on the bones of prey, bigger brains, and changes to the shape of hands indicating adaptation for tool-use. IE evidence for _old_ ... but not as old as the last common ancestor with the chimps. 2.6 million we have crafted stone tools Olduvai Gorge
 * p.284 Table of evidence with dates running 3.4mil to 750,000
 * p.314 Henrich argues humans are in the middle of a major transition.
+
+### Major Transitions
 > Step out into Wikipedia [The Major Transitions in Evolution](https://en.wikipedia.org/wiki/The_Major_Transitions_in_Evolution)
 > Choice bits of the list from Maynard-Smith and Szathmáry (as represented in Wikipedia) 
 > * Replicating molecules into chromosomes
