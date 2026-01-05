@@ -25,6 +25,18 @@ Much of this material, I know from other sources, but holy crap ...
   * p.218 the Tasmanian effect ... my debate with Paddy Holt!!
   * p.222 Tasmania in the lab
   * p.226 Example of the collective brains of sapiens in competition with bigger-brained neanderthalensis
+* p.281 How old is cumulative culture? Eg 4mil there are cut marks on the bones of prey, bigger brains, and changes to the shape of hands indicating adaptation for tool-use. IE evidence for _old_ ... but not as old as the last common ancestor with the chimps. 2.6 million we have crafted stone tools Olduvai Gorge
+* p.284 Table of evidence with dates running 3.4mil to 750,000
+* p.314 Henrich argues humans are in the middle of a major transition.
+> Step out into Wikipedia [The Major Transitions in Evolution](https://en.wikipedia.org/wiki/The_Major_Transitions_in_Evolution)
+> * Replicating molecules into chromosomes
+> * Prokaryotes to eukaryotes
+> * Sex
+> * Multicellularity
+> * Society.
+> Interesting that the thesis makes it explict that the changes are changes in **the thing that is replicating**. This is as close as I've seen to the 'information is life' idea. I'm still not really encountering anyone who is straight-up prepared to say, (as I do!) "Memes are life. Genes are a special case of memes." Perhaps partly they don't it because of the corollary: The next major transition is to digital. _We are screwed._ 
+
+> Man! I want to make this list a bit differently, and zero in on the correspondence of endogenous extinction-explosion events with the 'invention' by evolution of new technologies.  
 
 Why do I find Henrich a bit boring? Is it because I'm reading this material for the umpteenth time? Like, I don't have time to read the damn stuff again? The book is CENTRAL to this work, but I'm itchy to put it down. Put Henrich down and write some damn code.
 
