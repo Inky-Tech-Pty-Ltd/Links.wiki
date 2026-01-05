@@ -15,3 +15,4 @@ Much of this material, I know from other sources, but holy crap ...
 * p.139 James Cook, prestige, sauerkraut, and scurvy 
 * p.144 Cultural Evolutionary Game Theory ... omg my thesis of 1996. What a pity I did not find a way to remain in academia. Henrich cites a literature review (2010) by Chudek and Henrich
 * p.146 by this point Henrich is exactly in the space of my 90s thesis
+* p.150 The Na - a society without marriage. Paternity is uncertain, and to the extent that men invest in the welfare of children, it is toward their sister's children ... half-sisters, no doubt, in many cases
