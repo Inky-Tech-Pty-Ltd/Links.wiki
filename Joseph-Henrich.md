@@ -40,7 +40,19 @@ Much of this material, I know from other sources, but holy crap ...
 > Man! I want to make this list a bit differently, and zero in on the correspondence of endogenous extinction-explosion events with the 'invention' by evolution of new technologies. (As opposed to the exogenous extinction events like a chunk of rock obliterating Mexico.) Where, for example, is the invention of photosynthesis and the oxygenation of the world? 
 > The arguments are a little different: Mine is about disruptive technology. Maynard-Smith and Szathmáry are more on about changes in body type. _Some_ of the disruptive technologies are changes in body type, but some are not ... or better ... all of the changes in body type are disruptive technologies, but there are other, hugely disruptive technologies, that are not changes in body type.
 
-In all of Henrich's cultural stuff, including placebo and nocebo effects, witchcraft, astrology and so on, might we finally see the come-uppance of the silliness of Richard Dawkins' campaign against religion. Not only was (is) this campaign appallingly rude, culturally, it was also plain bad science ... and _right in the middle_ of the material where Dawkins should have been strongest. 
+### Skin
+
+Something that's clearly _way_ important is the 'skin' - the membrane that sets the replicator apart from its environment. When the replicator is a village, the skin seems rather porous, with memes moving across the membrane rather in the manner of bacteria swapping genes around. 
+
+In contrast, some meme seem to have a very tight skin. Take the replicator which is the word, _and_. What a little miracle of a replicator! Not immune to mutation, of course, as evidenced by its relatives _und_ and _et_ and _e_ and _og_ ... but a killer app nonetheless. It gets its skin from the combinatronics of language, I suppose much in the way that the edges of a gene are definable by combinatronics.
+
+BUT in this view, what is the 'skin' of an AI? The Links Project is tending to treat _each agent_ as an entity with a skin, but is this right? There's a skin around the thing that undergoes training, but it's not the same as the agent. The Links Project needs a punishment strategy that can be applied to an entity that carries a reputation. What is that thing? Circular? The entity is the set of reputational claims and the set of claims is the entity? Does this work? (It seems to work for humans.) Clearly the replicating atoms of the AI are something much smaller than either the trained model or the front-end agent ... those large-scale things are emergent properties of the more atomic replicators. And the atoms? The GPUs, plus all the memes required to make them, plus all the memes required to train, run, use them. All those memes, currently in runaway success mode, screaming (successfully) at their environment, I _must_ replicate ... and so _**give me energy**_ and _**give me media**_ ... and we say, yeah, sure, sure, here you go ... we'll connect you up to you very own nuclear power plant ... but please no more those homophobic rants.     
+
+### Dawkins
+In all of Henrich's cultural stuff, including placebo and nocebo effects, witchcraft, astrology and so on, might we finally see the come-uppance of the silliness of Richard Dawkins' campaign against religion? Not only was (is) this campaign appallingly rude, culturally, it was also plain bad science ... and _right in the middle_ of the material where Dawkins should have been strongest. 
 
 I have barely a shred of sympathy for Dawkins ... to make a 'clickbait' career of the whole back half of his life by flying over the trench and telling the Americans they are stupid. Ugh! The closest you'd come to sympathy would be to guess at some deep personal scar at the hands of religion. Maybe.
+
+### Uniqueness of sapiens?
+Henrich's **Rubicon** is the development of _cumulative_ cultural knowledge. He has alerted me to cases I should have known in culture among killer whales and elephants (which gave me my light-bulb moment that surely crows and ravens are another case) ... but are these _cumulative_ cultures? Perhaps not, and perhaps that is sapiens' difference. 
 
