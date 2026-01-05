@@ -10,3 +10,5 @@ Much of this material, I know from other sources, but holy crap ...
 
    * In this view, the parallel development of culture in Sapiens, Elephants, Ravens, and Killer Whales would put all those species a rung above the chimps and gorillas, who are stuck in their single environment. Poor old elephants have the fancy culture trick, but are stuck by being so damn BIG ... and in competition with bloody sapiens for resources. How did we beat them? I wonder, did we get there quicker by fluke and then actively suppress any development they made toward technology? Imagine facing an elephant wielding a projectile weapon, OMG. They are a bit strong. Elephant wars ... not funny or trivial in some parts of the world.
   * Not to mention a killer whale that decides it doesn't like boats.
+
+* p.139 James Cook, prestige, sauerkraut, and scurvy 
