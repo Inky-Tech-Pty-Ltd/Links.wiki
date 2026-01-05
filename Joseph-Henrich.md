@@ -16,3 +16,15 @@ Much of this material, I know from other sources, but holy crap ...
 * p.144 Cultural Evolutionary Game Theory ... omg my thesis of 1996. What a pity I did not find a way to remain in academia. Henrich cites a literature review (2010) by Chudek and Henrich
 * p.146 by this point Henrich is exactly in the space of my 90s thesis
 * p.150 The Na - a society without marriage. Paternity is uncertain, and to the extent that men invest in the welfare of children, it is toward their sister's children ... half-sisters, no doubt, in many cases
+* p.207 Depressing result that maybe it takes warfare to pull a society together into an increased set of 'cooperate' strategies
+* p.211 Chapter 12 - **Collective Brains** ... this is the core of the overlap between Henrich's work and this project
+  * p.211 Remote Inuit technology loss through disease and loss of an older, knowledge-store generation ... including isolation of the group because of loss of kayak tech. Rapid re-introduction of these technologies once reconnected to the rest of the Inuit collective brain
+  * p.214 Theoretical games, simulations, to demonstrate power of communication over lone geniuses
+  * P.215 Similar with undergraduates
+  * p.217 Island communities as test-beds for group size and (isolation???) ... he's saying isolation in the Pacific islands - contradicted, really, by everything else I've read about them ... they attempt to control for this using *degree* of isolation and technology. Certainly find bigger tool-set in larger populations, with Hawaii the outlier. 
+  * p.218 the Tasmanian effect ... my debate with Paddy Holt!!
+  * p.222 Tasmania in the lab
+  * p.226 Example of the collective brains of sapiens in competition with bigger-brained neanderthalensis
+
+Why do I find Henrich a bit boring? Is it because I'm reading this material for the umpteenth time? Like, I don't have time to read the damn stuff again? The book is CENTRAL to this work, but I'm itchy to put it down. Put Henrich down and write some damn code.
+
