@@ -2,9 +2,9 @@ The video below was generated with Deevid AI from [Elevenlabs](https://elevenlab
 
 In a few seconds, the AI has generated a fabulous piece of video, demonstrating human, or even super-human abilities in the medium.
 
-But it does not understand that in a Bob-and-Alice scenario, Bob is *necessarily* male. 
+But it does not understand that in a Bob-and-Alice cryptographic scenario, Bob is *necessarily* male. 
 
-It's a shock to to a human observer that the AI can get so many things right, but then fail in this basic feature. The damn thing understands the intricate subtleties of moving shadows falling away from light sources; but it does not know that Bob is a man!
+It's a shock to to a human observer that the AI can get so many things right, but then fail in this basic feature. The damn thing understands the intricate subtleties of depth of field, background music, and shadows; but it does not know that Bob is a man!
 
 An AI that had a digital equivalent of shame in its reward function would not be as vulnerable to these errors.
 
