@@ -1,6 +1,7 @@
 ### Errm ... this is a dumb way of doing this ...
 
 * Set up a 'GitHub Project'. Review the stuff below and make tickets out of whatever is useful 
+  * This is now started as a [GitHub Project](https://github.com/orgs/Inky-Tech-Pty-Ltd/projects/2)
 * Also review the [Trello board](https://trello.com/b/WDWAeGNh/links) for the same.
 
 ---
