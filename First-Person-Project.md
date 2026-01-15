@@ -90,7 +90,7 @@ of your identity, then you probably are valid and should also get verified statu
   * But what if old-school is awesome? hehe. I'm put in mind of a recent epic I had with Microsoft support. Half-way through the call I had the thought, "It will be a long, long time before an AI can mimic this level of confusion, frustration, and stupidity."
 * p60 Portability of reputations systems (essentially a term for something similar to the way I want to stitch many existing 'buckets' of reputational information together
 
-* Part 7, p62 "The First Person Network" This section is straight into the economic lure of the currently scattered networks of trust/reputation - the same lure identified in the [Bootstrap section]() of Links project.
+* Part 7, p62 "The First Person Network" This section is straight into the economic lure of the currently scattered networks of trust/reputation - the same lure identified in the [Bootstrap section](https://github.com/Inky-Tech-Pty-Ltd/Links?tab=readme-ov-file#bootstrap) of the Links project.
   > Now, think of the proprietary, closed trust networks we are surrounded by today: Uber. Lyft.
 Facebook. Twitter/X. Instagram. Snapchat. YouTube. LinkedIn. Amazon. eBay.
 Every one of these networks is a “trust silo” because the trust graphs they build are a core
