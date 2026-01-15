@@ -77,6 +77,16 @@ of your identity, then you probably are valid and should also get verified statu
 * p40 Part 5 - Decentralized Trust Graph 
 * p44 Verifiable relationships seem 'heavy' to me. Maybe your relationship to your phone becomes one that you just simply need ... and the habit flows from there? ... but the formalization of one-to-one human relationships is a subject of endless subtlety. Are we really gonna do it? Or we make the formal, verifiable relationship to our AI friend and it takes over from there? 
 
-* That screen-shot that I notionally put in the presentations I give in my mind's eye, hang on a sec ...
+* That screen-shot that I notionally put in the presentations that I compose in my mind's eye, hang on a sec ...
 
+<img width="1097" height="1009" alt="Steve Byrnes homepage" src="https://github.com/user-attachments/assets/92b60088-c217-4e7e-9812-3644ef23d0d5" />
 
+* Do people even _want_ to be private? They sure don't want to get scammed, but that is something different. People sure want prestige, which would seem somewhat incompatible with privacy. The ToIP people would say it's Byrnes' _choice_ to publish this information. Fair dos.
+* p50 OK, at this point the paper gets to reputation graphs, and the closest point of contact so far between FPP/ToIP and what I'm banging on about in the Links project. For my money, the paper does not deliver much in this area ... except perhaps the following lesson/advice ...
+* p52 "When it comes to reputation systems, which have been a recurring topic for all 20 years of Internet Identity Workshops, the standard warning is: “Here be dragons”"
+* p52 The section does at least talk about a reputation graph building on a trust graph. This is not _the same_ as me saying a trust graph is a special case of a reputation graph ... but it's somewhere in the ball park :p 
+* p59 A quote from a presentation slide "The Linux Kernel already requires identity and trust - they just use old-school methods and are looking for an upgrade"
+  * But what if old-school is awesome? hehe. I'm put in mind of a recent epic I had with Microsoft support. Half-way through the call I had the thought, "It will be a long, long time before an AI can mimic this level of confusion, frustration, and stupidity."
+* p60 Portability of reputations systems (essentially a term for something similar to the way I want to stitch many existing 'buckets' of reputational information together
+
+* Woo, I'm tired. Pick it up again at Part 7, p62 ...
