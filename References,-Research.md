@@ -1,7 +1,7 @@
 # Sources
-(The links are either to pages in the wiki with notes on the material, or to the source.)
+(The links below are either to pages in this wiki, or to source material.)
 
-Robin Dunbar, Geoffrey Hinton, Jimmy Wales, Richard Dawkins, Robert Axelrod, Nadia Eghbal, Ezra Klein, Chris Allen, Drummond Reed, Randy Farmer, Max Fisher, Jacinda Ardern, Matt Ridley, Tim Berners-Lee, Audrey Tang and Glenn Weyl, Kaliya Young, Stephen Pinker, [Steve Byrnes](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Steve-Byrnes), Richard Sutton, Megan Phelps-Roper, Ed Frenkel, Duncan Watts and Steven Strogatz, Larry Page and Sergey Brin, ...
+Robin Dunbar, Geoffrey Hinton, Jimmy Wales, Richard Dawkins, Robert Axelrod, Nadia Eghbal, Ezra Klein, [Chris Allen](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Chris-Allen), Drummond Reed, Randy Farmer, Max Fisher, Jacinda Ardern, Matt Ridley, Tim Berners-Lee, Audrey Tang and Glenn Weyl, Kaliya Young, Stephen Pinker, [Steve Byrnes](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Steve-Byrnes), Richard Sutton, Megan Phelps-Roper, Ed Frenkel, [Duncan Watts and Steven Strogatz](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Steve-Strogatz-and-Duncan-Watts), Larry Page and Sergey Brin, ...
 
 ### Key papers
 * Richard Sutton
@@ -18,7 +18,7 @@ Robin Dunbar, Geoffrey Hinton, Jimmy Wales, Richard Dawkins, Robert Axelrod, Nad
 
 
 * [Adam Marblestone](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Adam-Marblestone-interviewed-by-Dwarkesh-Patel)
-* Andrej Karpathy
+* [Andrej Karpathy](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Andrej-Karpathy)
 * [Demis Hassabis](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Demis-Habassis-interviewed-by-Dwarkesh-Patel)
 * George Church
 * Ilya Sustkever
