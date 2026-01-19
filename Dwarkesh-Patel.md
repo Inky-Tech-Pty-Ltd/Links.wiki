@@ -11,7 +11,7 @@ The material in (2) is super-relevant to the Links project. Patel's interviewees
 Or rather, the ones that seem most important to @joerasmussen (in reverse chronological) ...
 
 * Adam Marblestone [interview](https://youtu.be/_9V_Hbe-N1A) ... [commentary on a separate wiki page](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Adam-Marblestone-interviewed-by-Dwarkesh-Patel)
-* Ilya Sutskever [interview](https://youtu.be/aR20FWCCjAs?si=oDe0G4I4zEgJhlco)
+* Ilya Sutskever (SSI CEO. did his doctorate under [Geoff Hinton](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Geoffrey-Hinton) [interview](https://youtu.be/aR20FWCCjAs?si=oDe0G4I4zEgJhlco)
 * Satya Nadella (Nov 2024) [interview](https://youtu.be/8-boBsWcr5A?si=eGzjyPEMuxw1vu7I)
 * Andrej Karpathy [interview](https://youtu.be/lXUZvyajciY?si=CmKFJ-p14CjyGvlu)
 * Nick Lane [interview](https://youtu.be/0GMWxuYuxJI?si=6NW8oKx4SU15KWHU)
