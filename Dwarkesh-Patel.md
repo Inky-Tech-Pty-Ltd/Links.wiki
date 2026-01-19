@@ -25,6 +25,4 @@ Or rather, the ones that seem most important to @joerasmussen (in reverse chrono
 * Demis Hassabis - CEO of DeepMind (Google) - Gemini, AlphaGo/AlphaZero/Alpha Fold [interview](https://youtu.be/qTogNUV3CAI?si=l6hrcn9NqfcFB_IO) … [commentary](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Demis-Habassis-interviewed-by-Dwarkesh-Patel)
  
 
-Note this is definitely a curated list, rather than comprehensive. Interesting to me as I put it together that a lot of AI geeks are not making the cut for this selection … but the natural scientists that Patel has interviewed have basically all made the cut.
-
-From my perspective, evolutionary processes are 98% of the game in this topic.
+Note this is definitely a curated list, rather than comprehensive. Interesting to me as I put it together that a lot of AI geeks are not making the cut for this selection … but the natural scientists that Patel has interviewed have basically all made the cut. From my perspective, evolutionary processes are 98% of the game in this topic.
