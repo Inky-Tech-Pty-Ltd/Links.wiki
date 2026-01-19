@@ -6,22 +6,23 @@ The material in (2) is super-relevant to the Links project. Patel's interviewees
 
 @joerasmussen plans to add commentary for each of these - not so much because anyone might read it as because it helps to crystallise knowledge.
 
-*** Interviews
+#### Interviews
+
 Or rather, the ones that seem most important to @joerasmussen (in reverse chronological) ...
 
-* Adam Marblestone: [Interview](https://youtu.be/_9V_Hbe-N1A) ... [commentary on a separate wiki page](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Adam-Marblestone-interviewed-by-Dwarkesh-Patel)
-* [Ilya Sutskever](https://youtu.be/aR20FWCCjAs?si=oDe0G4I4zEgJhlco)
-* [Satya Nadella](https://youtu.be/8-boBsWcr5A?si=eGzjyPEMuxw1vu7I)
-* [Andrej Karpathy](https://youtu.be/lXUZvyajciY?si=CmKFJ-p14CjyGvlu)
-* [Nick Lane](https://youtu.be/0GMWxuYuxJI?si=6NW8oKx4SU15KWHU)
-* [Richard Sutton](https://youtu.be/21EYKqUsPfg?si=QovARM3RaNsgL4Bo)
-* [George Church](https://youtu.be/olmHHxFQwxo?si=Alw3NopfPZJP_oJz)
-* [Joseph Henrich](https://youtu.be/TcfhrThp1OU?si=os2pWVSidnm0p37s)
-* Satya Nadella (again) [interview](https://youtu.be/4GLSzuYXh6w?si=jPbOQXNUPTxSiGrc)
-* [Adam Brown](https://youtu.be/XhB3qH_TFds?si=qLG7IgiwGW_tQPxW)
-* [David Reich](https://youtu.be/Uj6skZIxPuI?si=ERnGFYZik7JyGRyZ)
-* [Dario Amodei](https://www.youtube.com/watch?v=Nlkk3glap_U)
-* Demis Hassabis - CEO of DeepMind (Google) - Gemini, AlphaGo/AlphaZero/Alpha Fold [interviwew](https://youtu.be/qTogNUV3CAI?si=l6hrcn9NqfcFB_IO) … [commentary](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Demis-Habassis-interviewed-by-Dwarkesh-Patel)
+* Adam Marblestone [interview](https://youtu.be/_9V_Hbe-N1A) ... [commentary on a separate wiki page](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Adam-Marblestone-interviewed-by-Dwarkesh-Patel)
+* Ilya Sutskever [interview](https://youtu.be/aR20FWCCjAs?si=oDe0G4I4zEgJhlco)
+* Satya Nadella (Nov 2024) [interview](https://youtu.be/8-boBsWcr5A?si=eGzjyPEMuxw1vu7I)
+* Andrej Karpathy [interview](https://youtu.be/lXUZvyajciY?si=CmKFJ-p14CjyGvlu)
+* Nick Lane [interview](https://youtu.be/0GMWxuYuxJI?si=6NW8oKx4SU15KWHU)
+* Richard Sutton [interview](https://youtu.be/21EYKqUsPfg?si=QovARM3RaNsgL4Bo)
+* George Church [interview](https://youtu.be/olmHHxFQwxo?si=Alw3NopfPZJP_oJz)
+* Joseph Henrich [interview](https://youtu.be/TcfhrThp1OU?si=os2pWVSidnm0p37s) ... [commentary](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Joseph-Henrich)
+* Satya Nadella (again - March 2024) [interview](https://youtu.be/4GLSzuYXh6w?si=jPbOQXNUPTxSiGrc)
+* Adam Brown] [interview](https://youtu.be/XhB3qH_TFds?si=qLG7IgiwGW_tQPxW)
+* David Reich [interview](https://youtu.be/Uj6skZIxPuI?si=ERnGFYZik7JyGRyZ)
+* Dario Amodei [interview](https://www.youtube.com/watch?v=Nlkk3glap_U) ... [commentary](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Dario-Amodei) 
+* Demis Hassabis - CEO of DeepMind (Google) - Gemini, AlphaGo/AlphaZero/Alpha Fold [interview](https://youtu.be/qTogNUV3CAI?si=l6hrcn9NqfcFB_IO) … [commentary](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Demis-Habassis-interviewed-by-Dwarkesh-Patel)
  
 
 Note this is definitely a curated list, rather than comprehensive. Interesting to me as I put it together that a lot of AI geeks are not making the cut for this selection … but the natural scientists that Patel has interviewed have basically all made the cut.
