@@ -21,4 +21,6 @@ Axiom 5 is a ‘synaptic connection weight’ kind of thing where I am reaching 
 
 ### ... or even, in a single word! (Thanks to Robin Dunbar)
 
-1. _Gossip._ [Chris Allen is also a reader of Dunbar](https://www.lifewithalacrity.com/article/the-dunbar-number-as-a-limit-to-group-sizes/)
+1. _Gossip._ 
+    
+    [(Chris Allen is also a reader of Dunbar)](https://www.lifewithalacrity.com/article/the-dunbar-number-as-a-limit-to-group-sizes/)
