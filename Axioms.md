@@ -19,7 +19,7 @@ Build a ‘reputation’ agent that can:
 
 Axiom 5 is a ‘synaptic connection weight’ kind of thing where I am reaching for an architecture of the village as a thinking organ.
 
-### ... or even, in a single word (Thanks to Robin Dunbar)
+### ... or even, in a single word (thanks to Robin Dunbar)
 
 1. _Gossip._ 
     
