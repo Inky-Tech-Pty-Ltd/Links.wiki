@@ -1,0 +1,24 @@
+The concept here is to draft an absolute minimum set of rules as the architectural foundation of the village. 
+
+The thinking goes: IF a village is computational machine for generating set of rules in response to opportunities and threats in the environment THEN the rules that serve as the foundation of the village must be an absolute minimum.
+
+(Otherwise they just get in the road of the ability of the Village to evolve.)
+
+### In two axioms:
+1.	There are agents. They have compute, memory, and agency
+2.	Patterns that exist in one generation survive at different rates into subsequent generations.
+
+### In five axioms, possibly more workable!
+
+Build a ‘reputation’ agent that can:
+1.	Store reputational information
+2.	Make reputational claims about itself, (identity claims,) and about others
+3.	Assess the reputational claims of others by checking its own data store, and by querying the social graph
+4.	Make decisions about what reputational claims are to be shared with whom
+5.	Seek out, strengthen, weaken, or shut down connections based on reputation.
+
+Axiom 5 is a ‘synaptic connection weight’ kind of thing where I am reaching for an architecture of the village as a thinking organ.
+
+### ... or even, in a single word! (Thanks to Robin Dunbar)
+
+1. _Gossip._
