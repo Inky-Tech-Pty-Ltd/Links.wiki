@@ -1,4 +1,4 @@
-In the Village Link project, _identity_ is nearly inseparable from _reputation_ ... and both overlap heavily with _search_ ... ie - identity is related to _discoverability_ in the social graph. Personal identity is 'fixed' in the graph by the same mechanism that backlinks 'fix' a webpage and make it discoverable by PageRank and similar systems.
+In the [Village Link project](https://github.com/Inky-Tech-Pty-Ltd/Links/blob/main/README.md), _identity_ is nearly inseparable from _reputation_ ... and both overlap heavily with _search_. In other words: Identity is related to _discoverability_ in the social graph, and an identity without a reputation is as good as useless. Personal identity is 'fixed' in the graph by the same mechanism that backlinks 'fix' the location and reputation of a webpage. (Making it discoverable by PageRank and similar systems).
 
 ... I need to find that diagram and plonk it here ...
 
