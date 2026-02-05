@@ -24,3 +24,5 @@ Axiom 5 is a ‘synaptic connection weight’ kind of thing where I am reaching 
 1. _Gossip._ 
     
     [(Chris Allen is also a reader of Dunbar)](https://www.lifewithalacrity.com/article/the-dunbar-number-as-a-limit-to-group-sizes/)
+
+The other part of the lure ... the exciting bit ... is that if we could adopt a very small rule-set, (that was real, and deep!) ... then we could hope for wide application and significant ramifications ... in the mould of the small rules sets that came from Kahn/Cerf or Berners-Lee.
