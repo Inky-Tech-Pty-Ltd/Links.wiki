@@ -2,7 +2,7 @@ The concept here is to draft an absolute minimum set of rules as the architectur
 
 The thinking goes: IF a village is computational machine for generating set of rules in response to opportunities and threats in the environment THEN the rules that serve as the foundation of the village must be an absolute minimum.
 
-(Otherwise the 'foundational' rules just get in the road of the ability of the _village_ to make its own rules.)
+... otherwise the 'foundational' rules just get in the road of the ability of the _village_ to make its own rules.
 
 ### In two axioms:
 1.	There are agents. They have compute, memory, and agency
