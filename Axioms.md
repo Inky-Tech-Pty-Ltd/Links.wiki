@@ -2,7 +2,7 @@ The concept here is to draft an absolute minimum set of rules as the architectur
 
 The thinking goes: IF a village is computational machine for generating set of rules in response to opportunities and threats in the environment THEN the rules that serve as the foundation of the village must be an absolute minimum.
 
-(Otherwise they just get in the road of the ability of the Village to evolve.)
+(Otherwise the 'foundational' rules just get in the road of the ability of the _village_ to make its own rules.)
 
 ### In two axioms:
 1.	There are agents. They have compute, memory, and agency
@@ -25,4 +25,4 @@ Axiom 5 is a ‘synaptic connection weight’ kind of thing where I am reaching 
     
     [(Chris Allen is also a reader of Dunbar)](https://www.lifewithalacrity.com/article/the-dunbar-number-as-a-limit-to-group-sizes/)
 
-The other part of the lure ... the exciting bit ... is that if we could adopt a very small rule-set, (that was real, and deep!) ... then we could hope for wide application and significant ramifications ... in the mould of the small rules sets that came from Kahn/Cerf or Berners-Lee.
+The other part of the lure ... the exciting bit ... is that if we could adopt a very small rule-set, (that was real, and deep!) ... then we could hope for wide application and significant ramifications ... in the mould of the small rule-sets that came from Kahn/Cerf or Berners-Lee.
