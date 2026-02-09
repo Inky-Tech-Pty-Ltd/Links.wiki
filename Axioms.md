@@ -17,7 +17,7 @@ Build a ‘reputation’ agent that can:
 4.	Make decisions about what reputational claims are to be shared with whom
 5.	Seek out, strengthen, weaken, or shut down connections based on reputation.
 
-Axiom 5 is a ‘synaptic connection weight’ kind of thing where I am reaching for an architecture of the village as a thinking organ.
+Axiom 5 is a ‘synaptic connection weight’ kind of thing which is reaching for an architecture of the village as a thinking organ.
 
 ### ... or even, in a single word (thanks to Robin Dunbar)
 
