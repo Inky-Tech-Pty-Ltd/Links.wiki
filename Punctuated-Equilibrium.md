@@ -12,7 +12,7 @@ Photosynthesis was an extraordinary innovation - just a wildly more efficient en
 
 But for a long, long time ... more than a billion years ... the oxidation sinks of the planet were so bottomless that only very small concentrations of the poison gas were sustained in the atmosphere. The anaerobic life-system of the planet was able to survive.
 
-But eventually the production of oxygen used up all of the available sink and started to become a real presence in the atmosphere. As this happened, anaerobic life was forced into a number of very specific environments that the poison gas could not reach, and our more familiar aerobic life-system took centre stage. 
+But eventually the production of oxygen used up all of the available sinks and started to become a real presence in the atmosphere. As this happened, anaerobic life was forced into a number of very specific environments that the poison gas could not reach, and our more familiar aerobic life-system took centre stage. 
 
 ### The Meme
 
