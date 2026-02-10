@@ -22,7 +22,7 @@ There's some competition between this wiki or [a Confluence wiki](https://inkyte
 
 There's some legacy material in the Confluence wiki that is embarrassingly hand-wavy ... and also other material in there that is better - particularly research notes- that should be brought over. I wonder if there is a tool to lift a bunch of pages from there to here? Probably 'yes'. (Actually ChatGPT is saying, 'no'.)
 
-@joerasmussen, @indkawickramasinghe, and @madushakumarasiri are using a Trello board for task management. Current working hypothesis is to bring that over to a GitHub 'Project'. This is set-up but so far not content, see [here]()
+@joerasmussen, @indkawickramasinghe, and @madushakumarasiri are using a Trello board for task management. Current working hypothesis is to bring that over to a GitHub 'Project'. This is set-up but so far no content, see [here]()
 
 ### Some things in this wiki are starting to build-out, for example ...
 
