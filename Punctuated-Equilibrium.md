@@ -1,4 +1,4 @@
-The 'punctuated equilibrium' model is a view of the planet on very long time scales - essentially on the scale of the four-plus billion years that the planet has existed.
+The 'punctuated equilibrium' model is a view of the planet on very long time scales - essentially on the scale of the four billion years or so that the planet has existed.
 
 On this scale, our history includes hugely consequential events that have changed whole systems of life. We have had 'snowball earth' events, where the whole ocean freezes over; massive asteroids have hit us; and mega-volcanoes have blackened the sky.
 
