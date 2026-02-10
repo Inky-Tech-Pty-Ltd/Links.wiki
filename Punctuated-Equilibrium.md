@@ -20,7 +20,8 @@ The argument here is that the disruptive technology is the meme. A meme is a dif
 
 With this definition, birdsong (for example) consists of memes. At a given point in time, different songs will have different levels of effectiveness in copying versions of themselves into later generations. More effective songs will tend to drive less effective songs to extinction. After many generations, the inevitable, mathematical, effect is that songs behave as though they are goal-seeking for the propagation of their own kind.
 
-For a long, long, time ... maybe 3 or 4 hundred million years ... the meme technology bubbles along without having very much impact on the overall energy budget of the planet. But then along comes a species that invents a series of ever-more efficient meme-propagation technologies: Similar to birdsong, they have aggressive display, for sure ... but then they invent material culture. Then language, then writing and numbers, the printing press, the telegraph, the transistor, the internet, and AI. Ouch, who are these people?! Nutters.
+For a long, long, time ... maybe 3 or 4 hundred million years ... the meme technology bubbles along without having very much impact on the overall energy budget of the planet. But then along comes a species that invents a series of ever-more 
+-efficient meme-propagation technologies: Similar to birdsong, they have aggressive display, for sure ... but then they invent material culture. Then language, then writing and numbers, the printing press, the telegraph, the transistor, the internet, and AI. Ouch, who are these people?! Nutters.
 
 The meme idea is not new. It was popularised by Richards Dawkins' 1976 book, _The Selfish Gene_, but it dates back at least to 1909 in Richard Wolfgang Semon's work, _Die Mneme_. 
 
