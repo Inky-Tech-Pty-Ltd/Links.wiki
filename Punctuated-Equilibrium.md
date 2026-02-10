@@ -8,7 +8,7 @@ The paragraphs below explore the possibility that we are in the middle of a punc
 
 ### Photosynthesis
 
-Photosynthesis was an extraordinary innovation - just a wildly more efficient energy pathway than the things that came before. The process had a side-effect that it emitted a terrible poison gas - oxygen. Oxygen caused everything organic to rot. It caused many metallic things to rust. (Later, at higher concentrations, it would cause fire. Fire!)
+Photosynthesis was an extraordinary innovation - just a wildly more efficient energy pathway than the things that came before. The process had a side-effect that it emitted a terrible poison gas - oxygen. Oxygen caused everything organic to rot. It caused many things that are metallic to rust. (Later, at higher concentrations, it would cause fire. Fire!)
 
 But for a long, long time ... more than a billion years ... the oxidation sinks of the planet were so bottomless that only very small concentrations of the poison gas were sustained in the atmosphere. The anaerobic life-system of the planet was able to survive.
 
