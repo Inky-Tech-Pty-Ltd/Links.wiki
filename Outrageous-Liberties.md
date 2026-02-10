@@ -1,4 +1,4 @@
-## Bootstrap strategy
+## Strategy
 
 If it is to become successful, the project would need to go viral at some point. The working hypothesis for manufacturing this viral event goes something like this:
 
