@@ -4,7 +4,7 @@ On this scale, our history includes hugely consequential events that have change
 
 We also get hit by disruptive technologies. Examples include the developments of photosynthesis (about 3.5 billion years ago), the eucaryotic cell (maybe 2 billion years ago), and the complex body-plans of the Cambrian explosion (a bit more than 500 million years ago).
 
-The paragraphs below explore the possibility that we are in the middle of a punctuation. For framing, the discussion uses the story of photosynthesis and the Great Oxygenation. It then argues that the deeper driver of the current event is the rise of the meme.
+The paragraphs below explore the possibility that we are in the middle of a punctuation. For framing, the discussion uses the story of photosynthesis and the Great Oxidation. It then argues that the deeper driver of the current event is the rise of the meme.
 
 ### Photosynthesis
 
