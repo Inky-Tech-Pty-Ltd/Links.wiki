@@ -1,6 +1,6 @@
 The concept here is to draft an absolute minimum set of rules as the architectural foundation of the [Village Link project](https://github.com/Inky-Tech-Pty-Ltd/Links). 
 
-The thinking goes: IF a village is computational machine for generating sets of rules in response to opportunities and threats in the environment THEN the rules that serve as the foundation of the village must be an absolute minimum.
+The thinking goes: IF a village is a computational machine for generating sets of rules in response to opportunities and threats in the environment THEN the rules that serve as the foundation of the village must be an absolute minimum.
 
 ... otherwise the 'foundational' rules just get in the road of the ability of the village to make _its own_ rules.
 
