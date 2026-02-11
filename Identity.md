@@ -1,16 +1,20 @@
-It's common enough in internet projects to emphasise sovereignty of identity. The intention is the best intention in the world - to create a bulwark for the individual against the potential tyrannies of power.
+It's common enough in internet projects to emphasise sovereignty of identity. This is done with the best intention in the world - to create a bulwark for the individual against the tyrannies of power - but it means that those projects are skewed to one side of the ancient dichotomy between self and community.
 
-But it means that those projects are skewed to one side of the ancient dichotomy between self and community.
+In the [Village Link project](https://github.com/Inky-Tech-Pty-Ltd/Links/blob/main/README.md), _identity_ is built from _reputation_. Individuals make significant attempts to forge their own reputation - attempts in which they are only partly successful. Significant pieces of an identity come from the assessments of others.
 
-In the [Village Link project](https://github.com/Inky-Tech-Pty-Ltd/Links/blob/main/README.md), _identity_ is built from _reputation_ (and from _search_, explored below). Individuals make significant attempts to forge their reputation - attempt in which they are 
+For Alice, the 'Bob' identity is a bundle of observations from the past that allow certain predictions to be made about the future. Some, but not all, of this information comes from Bob. Bob is hardly a neutral party.
 
-... and both overlap heavily with _search_. In other words: Identity is related to _discoverability_ in the social graph, and an identity without a reputation is as good as useless. Personal identity is 'fixed' in the graph by the same mechanism that backlinks 'fix' the location and reputation of a webpage. (Making it discoverable by PageRank and similar systems).
+The third part of the diagram below is _search_. Alice has to be able to find Bob. She is risk-averse that she wants _the real_ Bob. This is achieved by tracing through the connections in the social graph. The social graph is particular about connecting to the real Bob and, in the mass, is relatively unlikely to connect to fake Bobs. The effect is explored in more detail on a separate page, [Authentication](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Authentication,-Passwords,-and-2FA).
 
 <p align="center">
 <img width="565" height="462" alt="Search-Identity-Reputation" src="https://github.com/user-attachments/assets/f46dbe48-ad4e-4b0d-8190-fb2b00e7f849" />
 </p>
 
 
-Is this different from the Self-Sovereign Identity (SSI) concept [developed by Chris Allen](https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/) and refined since? [By Michael Hermann, among others](https://hyperonomy.com/2025/11/30/updated-expanded-principles-of-self-sovereign-identity-web-7-0-draft-proposal-2-20-principles/)?
 
-It actually seems _way_ different to me. I feel like I am defining identity as a node in the graph - ie from the outside in - whereas SSI is defining identity from the inside out ... emphasis on _sovereign_.
+***
+ Earlier note to self ...
+
+> Is this different from the Self-Sovereign Identity (SSI) concept [referenced by Chris Allen](https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/) and refined since? [By Michael Herman, among others](https://hyperonomy.com/2025/11/30/updated-expanded-principles-of-self-sovereign-identity-web-7-0-draft-proposal-2-20-principles/)?
+>
+> It actually seems _way_ different to me. I feel like I am defining identity as a node in the graph - ie from arrows (backlinks!) that point from the outside in - whereas SSI is defining identity from the inside out ... emphasis on _sovereign_.
