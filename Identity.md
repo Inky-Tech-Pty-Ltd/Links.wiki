@@ -4,7 +4,11 @@ In the [Village Link project](https://github.com/Inky-Tech-Pty-Ltd/Links/blob/ma
 
 For Alice, the 'Bob' identity is a bundle of observations from the past that allow certain predictions to be made about the future. Some, but not all, of this information comes from Bob. Bob is hardly a neutral party.
 
-The third part of the diagram below is _search_. Alice has to be able to find Bob. She is risk-averse that she wants _the real_ Bob. This is achieved by tracing through the connections in the social graph. The social graph is particular about connecting to the real Bob and, in the mass, is relatively unlikely to connect to fake Bobs. The effect is explored in more detail on a separate page, [Authentication](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Authentication,-Passwords,-and-2FA).
+The third part of the diagram below is _search_. Alice has to be able to find Bob. She is risk-averse that she wants _the real_ Bob. This is achieved by tracing through the connections in the social graph. The social graph is particular about connecting to the real Bob and, in the mass, is relatively unlikely to connect to fake Bobs. 
+
+That is to say: Search, like identity is built from reputation. 
+
+The effect is explored in more detail on a separate page, [Authentication](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Authentication,-Passwords,-and-2FA).
 
 <p align="center">
 <img width="565" height="462" alt="Search-Identity-Reputation" src="https://github.com/user-attachments/assets/f46dbe48-ad4e-4b0d-8190-fb2b00e7f849" />
