@@ -8,7 +8,7 @@ The third part of the diagram below is _search_. Alice has to be able to find Bo
 
 That is to say: Search, like identity is built from reputation. 
 
-The effect is explored in more detail on a separate page, [Authentication](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Authentication,-Passwords,-and-2FA).
+The 'search' effect is explored in more detail on a separate page, [Authentication](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Authentication,-Passwords,-and-2FA).
 
 <p align="center">
 <img width="565" height="462" alt="Search-Identity-Reputation" src="https://github.com/user-attachments/assets/f46dbe48-ad4e-4b0d-8190-fb2b00e7f849" />
