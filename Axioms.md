@@ -4,9 +4,10 @@ The thinking goes: IF a village is a computational machine for generating sets o
 
 ... otherwise the 'foundational' rules just get in the road of the ability of the village to make _its own_ rules.
 
-### In two axioms:
-1.	There are agents. They have compute, memory, and agency
-2.	Patterns that exist in one generation survive at different rates into subsequent generations.
+### In three axioms:
+1. There are agents. They have compute, memory, and agency
+2. Agents display behaviour. Behaviour includes messaging. Messages include reputation claims
+3. Patterns that exist in one generation survive at different rates into subsequent generations.
 
 ### In five axioms, possibly more workable!
 
@@ -19,10 +20,12 @@ Build a ‘reputation’ agent that can:
 
 Axiom 5 is a ‘synaptic connection weight’ kind of thing which is reaching for an architecture of the village as a thinking organ.
 
-### ... or even, in a single word (thanks to Robin Dunbar)
+### ... or even, in a single word 
 
 1. _Gossip._ 
-    
-    [(Chris Allen is also a reader of Dunbar)](https://www.lifewithalacrity.com/article/the-dunbar-number-as-a-limit-to-group-sizes/)
+
+(The concept of gossip as the original governance mechanism of our species is thanks to Robin Dunbar)    
+
+[(Chris Allen is also a reader of Dunbar)](https://www.lifewithalacrity.com/article/the-dunbar-number-as-a-limit-to-group-sizes/)
 
 The other part of the lure ... the exciting bit ... is that if we could adopt a very small rule-set, (that was real, and deep!) ... then we could hope for wide application and significant ramifications ... in the mould of the small rule-sets that came from Kahn/Cerf or Berners-Lee.
