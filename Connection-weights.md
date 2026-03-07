@@ -1,8 +1,8 @@
 Earlier iterations of the [Village Link project](https://github.com/Inky-Tech-Pty-Ltd/Links) envisaged the construction of social graphs that have relationships that act like the connections in a neural net - with weights attached to each connection. The concept was that these weightings would then become part of the village thinking machine.
 
-As the project has matured a bit, it has become obvious that while actors may _choose_ to put weights on their private, and even maybe their public assessments of relationship strengths, this is not in scope for the project. Such a weighting system, if it evolved, is something that the standard would support, but which the project does not have to build. 
+As the project has matured a bit, it has become obvious that while actors may _choose_ to put weights on their private, and maybe even their public assessments of relationship strengths, this is not in scope for the project. Such a weighting system, if it evolved, is something that the standard would support, but which the project does not have to build. 
 
-This could be stated in a stronger way: A neural net system that runs between actors is an example of a set of norms. If the Village Link project built his thing, it would be getting in the road of villages doing what they are designed to do. In theory, a village could develop a set of norms that is even  more sophisticated than a neural net, and the job of the project is to stay out of the damn way.
+This could be stated in a stronger way: A neural net system that runs between actors is an example of a set of norms. If the Village Link project built this thing, it would be getting in the road of villages doing what they are designed to do. In theory, a village could develop a set of norms that is even  more sophisticated than a neural net, and the job of the project is to stay out of the damn way.
 
 
 ***
