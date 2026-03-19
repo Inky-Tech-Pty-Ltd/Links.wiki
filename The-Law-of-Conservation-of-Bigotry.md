@@ -1,4 +1,4 @@
-This is a dismal idea :- An idea that tribalism is so deep-seated in our psychology, that:
+This is a dismal idea :- An idea that tribalism is so deep-seated in our psychology that:
 
 **IF** the political and social circumstances are such that racism, sectarianism, caste, sexism, and homophobia are squeezed out of a society;
 
