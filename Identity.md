@@ -6,7 +6,7 @@ For Alice, the 'Bob' identity is a bundle of observations from the past that all
 
 The third part of the diagram below is _search_. Alice has to be able to find Bob. She is risk-averse that she wants _the real_ Bob. This is achieved by tracing through the connections in the social graph. The social graph is particular about connecting to the real Bob and, in the mass, is relatively unlikely to connect to fake Bobs. 
 
-That is to say: Search, like identity is built from reputation. 
+That is to say: Search, like identity, is built from reputation. 
 
 The 'search' effect is explored in more detail on a separate page, [Authentication](https://github.com/Inky-Tech-Pty-Ltd/Links/wiki/Authentication,-Passwords,-and-2FA).
 
@@ -14,7 +14,7 @@ The 'search' effect is explored in more detail on a separate page, [Authenticati
 <img width="565" height="462" alt="Search-Identity-Reputation" src="https://github.com/user-attachments/assets/f46dbe48-ad4e-4b0d-8190-fb2b00e7f849" />
 </p>
 
-
+The idea of this Venn diagram is that the interesting bit is the triple-overlap in the middle ... and that perhaps the triply-overlapped section is the main game of identity, and that we could be thinking of identity/search/reputation as a single bundle - almost three names for a single thing, or one thing seen from three angles.
 
 ***
  Earlier note to self ...
