@@ -14,7 +14,7 @@ The 'search' effect is explored in more detail on a separate page, [Authenticati
 <img width="565" height="462" alt="Search-Identity-Reputation" src="https://github.com/user-attachments/assets/f46dbe48-ad4e-4b0d-8190-fb2b00e7f849" />
 </p>
 
-The idea of this Venn diagram is that the interesting bit is the triple-overlap in the middle ... and that perhaps the triply-overlapped section is the main game of identity, and that we could be thinking of identity/search/reputation as a single bundle - almost three names for a single thing, or one thing seen from three angles.
+The idea here is that the centre of the Venn diagram is the interesting bit ... and that perhaps the triply-overlapped section is the main game of identity, and that we could think of identity/search/reputation as a single bundle - almost three names for a single thing, or for one thing seen from three angles.
 
 ***
  Earlier note to self ...
