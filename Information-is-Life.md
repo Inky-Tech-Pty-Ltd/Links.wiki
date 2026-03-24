@@ -9,7 +9,7 @@ Also in this view, _all_ information is alive, but not all information is equall
 
 For 25 years or so, Joe believed the phrase, _information is life_ to be his own formulation; but then, around 2020, he re-read a book by Matt Ridley, _The Red Queen_. In that book, he discovered the phrase, "Life is information" (p.69)
 
-Joe had read this book many times during the 1990s, and indeed he was so taken with it that an early draft of his 1996 thesis on Altruism read as follows:
+Joe had studied this book closely in the 1990s, and indeed he was so taken with it that an early draft of his 1996 thesis on Altruism read as follows:
 
 > In _The Red Queen_, Matt Ridley says ...
 >
