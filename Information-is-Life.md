@@ -21,4 +21,4 @@ Joe had read this book many times during the 1990s, and indeed he was so taken w
 
 ### Copies and Errors
 
-The evidence suggests, strongly, that the meme, "Life is Information," _infected_ Joe's brain in 1995 or 1996, and then laid dormant for about 25 years, and then re-emerged, with a transpose mutation, as "Information is Life".
+The forensic evidence suggests that the meme, "Life is Information," _infected_ Joe's brain in 1995 or 1996, and then laid dormant for about 25 years. After that it re-emerged, with a transpose mutation, as "Information is Life".
